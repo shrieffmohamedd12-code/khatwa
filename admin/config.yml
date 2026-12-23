@@ -1,0 +1,54 @@
+# لوحة تحكم موقع خطوة
+# حساب GitHub والمستودع اللي الموقع محفوظ فيه
+backend:
+  name: github
+  repo: shrieffmohamedd12-code/khatwa
+  branch: main
+
+# مكان الصور اللي بترفعها
+media_folder: images/uploads
+public_folder: images/uploads
+
+collections:
+  - name: store
+    label: "المتجر"
+    files:
+      - name: products
+        label: "المنتجات والأسعار"
+        file: data/products.json
+        fields:
+          - name: items
+            label: "المنتجات"
+            label_singular: "منتج"
+            widget: list
+            summary: "{{fields.name_ar}} — {{fields.price}}"
+            fields:
+              - { name: name_ar, label: "اسم المنتج بالعربي", widget: string }
+              - { name: name_en, label: "اسم المنتج بالإنجليزي", widget: string }
+              - name: category
+                label: "القسم"
+                widget: select
+                options:
+                  - { label: "كوتشيات", value: sneakers }
+                  - { label: "هوديز", value: hoodies }
+                  - { label: "تيشيرتات", value: tees }
+                  - { label: "بناطيل", value: pants }
+                  - { label: "إكسسوارات", value: accessories }
+              - { name: price, label: "السعر", widget: number, value_type: int, min: 0 }
+              - { name: old_price, label: "السعر قبل الخصم (اكتب 0 لو مفيش خصم)", widget: number, value_type: int, min: 0, default: 0, required: false }
+              - { name: image, label: "صورة المنتج", widget: image }
+              - { name: sizes, label: "المقاسات (افصل بينهم بفاصلة)", widget: string, hint: "مثال: 40, 41, 42" }
+              - { name: available, label: "متاح", widget: boolean, default: true }
+      - name: settings
+        label: "بيانات البراند"
+        file: data/settings.json
+        fields:
+          - { name: whatsapp, label: "رقم الواتساب (مثال: 01012345678)", widget: string, required: false }
+          - { name: instagram, label: "لينك إنستجرام", widget: string, required: false }
+          - { name: facebook, label: "لينك فيسبوك", widget: string, required: false }
+          - { name: currency_ar, label: "العملة بالعربي", widget: string, default: "ج.م" }
+          - { name: currency_en, label: "العملة بالإنجليزي", widget: string, default: "EGP" }
+          - { name: shipping_ar, label: "شريط الشحن (عربي)", widget: string }
+          - { name: shipping_en, label: "شريط الشحن (إنجليزي)", widget: string }
+          - { name: about_ar, label: "مين احنا (عربي)", widget: text }
+          - { name: about_en, label: "مين احنا (إنجليزي)", widget: text }
