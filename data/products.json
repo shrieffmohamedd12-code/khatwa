@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "name_ar": "كوتشي ستريت أبيض",
+      "name_en": "Street Low — White",
+      "category": "sneakers",
+      "price": 1450,
+      "old_price": 1750,
+      "image": "images/uploads/sneaker-white.svg",
+      "sizes": "40, 41, 42, 43, 44",
+      "available": true
+    },
+    {
+      "name_ar": "كوتشي هاي توب أسود",
+      "name_en": "High Top — Black",
+      "category": "sneakers",
+      "price": 1650,
+      "old_price": 0,
+      "image": "images/uploads/sneaker-black.svg",
+      "sizes": "39, 40, 41, 42, 43",
+      "available": true
+    },
+    {
+      "name_ar": "هودي أوفر سايز",
+      "name_en": "Oversized Hoodie",
+      "category": "hoodies",
+      "price": 950,
+      "old_price": 0,
+      "image": "images/uploads/hoodie.svg",
+      "sizes": "S, M, L, XL",
+      "available": true
+    },
+    {
+      "name_ar": "تيشيرت قطن بيزك",
+      "name_en": "Basic Cotton Tee",
+      "category": "tees",
+      "price": 390,
+      "old_price": 450,
+      "image": "images/uploads/tee.svg",
+      "sizes": "S, M, L, XL, XXL",
+      "available": true
+    },
+    {
+      "name_ar": "بنطلون كارجو",
+      "name_en": "Cargo Pants",
+      "category": "pants",
+      "price": 820,
+      "old_price": 0,
+      "image": "images/uploads/cargo.svg",
+      "sizes": "30, 32, 34, 36",
+      "available": false
+    },
+    {
+      "name_ar": "كاب خطوة",
+      "name_en": "Khatwa Cap",
+      "category": "accessories",
+      "price": 290,
+      "old_price": 0,
+      "image": "images/uploads/cap.svg",
+      "sizes": "مقاس واحد",
+      "available": true
+    }
+  ]
+}
