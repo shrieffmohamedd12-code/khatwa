@@ -5,7 +5,6 @@ backend:
   repo: shrieffmohamedd12-code/khatwa
   branch: main
   # تسجيل الدخول بيعدّي على Netlify (الموقع نفسه على GitHub Pages)
-  base_url: https://api.netlify.com
   site_domain: khatwa-eg.netlify.app
 
 # مكان الصور اللي بترفعها
