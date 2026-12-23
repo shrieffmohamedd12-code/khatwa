@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><rect width="600" height="600" fill="#dfe4ff"/><ellipse cx="300" cy="470" rx="210" ry="22" fill="#000" opacity=".12"/><g stroke="#111" stroke-width="7" stroke-linejoin="round">
+<path d="M140 340 C140 200 230 160 300 160 C370 160 460 200 460 340 Z" fill="#ff5a3c"/>
+<path d="M140 340 C250 320 420 330 540 380 C500 410 400 400 300 380 C230 368 170 362 140 340Z" fill="#d84426"/>
+<circle cx="300" cy="160" r="14" fill="#d84426"/>
+<text x="300" y="285" font-family="Arial" font-weight="900" font-size="64" text-anchor="middle" fill="#fff" stroke="none">خطوة</text></g></svg>
